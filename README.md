@@ -18,3 +18,7 @@
 등록 차량의 인증부터 코일 정렬, 무선 충전, 상태 확인까지 전 과정을 시연했습니다. 정렬 후 **코일 중심 오차는 약 ±0.7 cm 이내**였으며, 미등록 차량은 충전이 차단됐습니다.
 
 [웹 데모 코드 및 실행 방법 · `master` 브랜치](https://github.com/skku970412/final_proj_EE_jolup/tree/master#readme)
+
+## 프로젝트 포스터
+
+[![YOLO-Charge 종합설계 포스터. 차량 번호판 인식, 코일 자동 정렬, 무선 충전 시스템의 구성도와 축소 모형 시연 사진](assets/yolo-charge-poster.png)](https://raw.githubusercontent.com/skku970412/final_proj_EE_jolup/main/assets/yolo-charge-poster.png)
